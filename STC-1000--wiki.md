@@ -7,3 +7,6 @@ The [STC-1000+ project](https://github.com/matsstaff/stc1000p) (and the derived 
 In addition it also includes a cheap and easy way to _upload_ the firmware to the STC-1000, using the readily available Arduino platform as a programmer, eliminating the need for a proprietary and expensive programmer.
 
 The STC-1000+ project(s) are open source, released under the [GNU General Public License version 3](http://www.gnu.org/copyleft/gpl.html). In addition, all the tools used for development are open source (i.e. no proprietary compiler).
+
+## Limitations
+This entire project only targets the **A400_P** version of the hardware. There seems to be a lot of clones around that use different hardware (the MCU in particular), that is not compatible.
